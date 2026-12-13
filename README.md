@@ -4,6 +4,8 @@ Lager PDF-er for andre apper i teamet. Sprinter bruker [pdfgenrs](https://github
 
 `pdfgenrs` bruker [Typst](https://typst.app/) som templating engine. 
 
+Imaget heter `sp-sprinter` som repoet, men Nais-applikasjonen heter av historiske grunner `sprinter` og ikke `sp-sprinter`.
+
 ## Hva appen gjør
 
 En app sender JSON med innholdet til `POST /api/v1/genpdf/<app>/<mal>` og får tilbake en PDF. Malene ligger i `templates/<app>/`.
