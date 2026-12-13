@@ -12,7 +12,7 @@ En app sender JSON med innholdet til `POST /api/v1/genpdf/<app>/<mal>` og får t
 
 ## Integrasjoner
 
-- **Svarer** på HTTP-kall fra [spre-gosys](https://github.com/navikt/helse-spre/tree/main/gosys) og [sporhund](https://github.com/navikt/helse-sporhund). Hvilke apper som får kalle Sprinter, står under `accessPolicy` i [`deploy/`](deploy).
+- **Svarer** på HTTP-kall fra [spre-gosys](https://github.com/navikt/sp-spre/tree/main/gosys) og [sporhund](https://github.com/navikt/sp-sporhund). Hvilke apper som får kalle Sprinter, står under `accessPolicy` i [`deploy/`](deploy).
 
 ## Kom i gang
 
